@@ -1,0 +1,20 @@
+{
+  "name": "stripe-dunning-retry-schedule",
+  "version": "1.0.0",
+  "description": "Zero-dependency Stripe invoice.payment_failed decline classifier, idempotency guard, and smart dunning schedule planner.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://renewalrescue.com",
+  "keywords": [
+    "stripe",
+    "dunning",
+    "involuntary-churn",
+    "saas-billing",
+    "webhooks",
+    "idempotency"
+  ],
+  "license": "MIT"
+}
